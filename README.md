@@ -1,99 +1,123 @@
+ # Anusha Sinha
 
-# Anusha Sinha
-
-[![GitHub stars](https://img.shields.io/github/stars/themlphdstudent/awesome-github-profile-readme-templates.svg)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/themlphdstudent/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/network)
-[![GitHub contributors](https://img.shields.io/github/contributors/themlphdstudent/awesome-github-profile-readme-templates.svg?color=blue)](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/network)
-
-A collection of GitHub profile README's examples.
-
-[Contributions](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/CONTRIBUTING.md) are welcome. Read the [Guidelines](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates/blob/master/CONTRIBUTING.md) on how to contribute.
-Feel free to add your or someone else's GitHub profile README file.
-Don't forget to hit the :star: if you like this repo.
-# 🌟 My GitHub Project
-
-<div align="center">
-<h2> 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30px"></h2>
-</div>
-
-<div align="center" width="50">
-
-<img src="https://i.imgur.com/dTYwdG1.gif" alt="Welcome!" width="300"/>
-
-</div>
-
-<div align="center">
-
-You have finally discovered my Github profile. <br>
-Please feel free to clone/fork projects, raise issues and submit PRs if you think something could be better. <br>
-Ask me anything <a href="https://github.com/ABSphreak/ABSphreak/issues/new"><b>here</b></a><br>
-or <a href="mailto:absphreak@outlook.com"><b>email</b></a> me
-
-<i>Happy Coding!</i> 😊
-
-</div>
-
-<div align="center">
-
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=ABSphreak&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="ABSphreak's Github Stats">
-
-</br>
-</br>
-<i>Random dev joke for you! (create your own by clicking here ↓)</i><br>
-<a href="https://readme-jokes.vercel.app"><img align="center" src="https://readme-jokes.vercel.app/api" alt="README Jokes"></a>
+[![GitHub stars](https://img.shields.io/github/stars/Anusha-2006-Tech/Anusha-2006-Tech.svg)](https://github.com/Anusha-2006-Tech)
+[![GitHub forks](https://img.shields.io/github/forks/Anusha-2006-Tech/Anusha-2006-Tech.svg?color=blue)](https://github.com/Anusha-2006-Tech)
+[![Profile views](https://komarev.com/ghpvc/?username=Anusha-2006-Tech&color=blue)](https://github.com/Anusha-2006-Tech)
 
 ---
-[![HitCount](http://hits.dwyl.com/ABSphreak/ABSphreak.svg)](http://hits.dwyl.com/ABSphreak/ABSphreak)
 
-<i>Follow me around the web:</i><br>
+# 🌟 My GitHub Profile
 
-  <!-- <a target="_blank" href="https://www.linkedin.com/in/absphreak/">🇱​🇮​🇳​🇰​🇪​🇩​🇮​🇳​</a> ●
-  <a target="_blank" href="https://www.instagram.com/absphreak/">🇮​🇳​🇸​🇹​🇦​🇬​🇷​🇦​🇲​</a> ●
-  <a target="_blank" href="https://www.facebook.com/originalphreak/">🇫​🇦​🇨​🇪​🇧​🇴​🇴​🇰​</a> ●
-  <a target="_blank" href="https://open.spotify.com/user/0170agi99s5hh187g7mtz245b">🇸​🇵​🇴​🇹​🇮​🇫​🇾​</a>
-  <a target="_blank" href="https://dev.to/ABSphreak">🇸​🇵​🇴​🇹​🇮​🇫​🇾​</a> -->
-
-<a href="https://www.linkedin.com/in/absphreak" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/absphreak" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.facebook.com/originalphreak" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-<a href="https://open.spotify.com/user/0170agi99s5hh187g7mtz245b" target="_blank"><img src="https://img.shields.io/badge/Spotify-%231ED760.svg?&style=flat-square&logo=spotify&logoColor=white" alt="Spotify"></a>
-<a href="https://dev.to/ABSphreak" target="_blank"><img src="https://img.shields.io/badge/DEV-%230A0A0A.svg?&style=flat-square&logo=DEV.to&logoColor=white" alt="DEV.to"></a>
-
+<div align="center">
+<h2>𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜/>! 
+<img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30px"></h2>
 </div>
 
-<!-- [🇱​🇮​🇳​🇰​🇪​🇩​🇮​🇳​](https://www.linkedin.com/in/absphreak/) ● [🇮​🇳​🇸​🇹​🇦​🇬​🇷​🇦​🇲​](https://www.instagram.com/absphreak/) ● [🇫​🇦​🇨​🇪​🇧​🇴​🇴​🇰​](https://www.facebook.com/originalphreak/) ● [🇸​🇵​🇴​🇹​🇮​🇫​🇾​](https://open.spotify.com/user/0170agi99s5hh187g7mtz245b) -->
+<div align="center">
+<img src="https://i.imgur.com/dTYwdG1.gif" alt="Welcome!" width="300"/>
+</div>
 
-<!--
-**ABSphreak/ABSphreak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **B.Tech Mechanical Engineering student at IIIT Kurnool**  
+🤖 Passionate about **Robotics, Mechanical Design & Machine Learning**  
+🔬 Strong interest in **research, innovation, and real-world problem solving**  
+🚀 Aspiring **Robotics Engineer**
 
------
-Credits: [ABSphreak](https://github.com/ABSphreak)
+You have finally discovered my GitHub profile!  
+Feel free to **clone/fork repositories**, raise issues, and submit PRs if you find ways to improve things.  
+Let’s learn and build together 💡
 
-Last Edited on: 30/08/2020
+---
 
-<!--
-**Anusha-2006-tech/Anusha-2006-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠 Skills & Technologies
 
-Here are some ideas to get you started:
+### 🔹 Programming Languages
+- Python  
+- C  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Tools & Platforms
+- Git & GitHub  
+- VS Code  
+- Arduino  
+- Fusion 360  
+- CATIA  
+
+### 🔹 Domains of Interest
+- 🤖 Robotics  
+- 🧠 Machine Learning  
+- 🛠 Mechanical Design  
+- 📐 CAD / Product Design  
+
+---
+
+## 🚀 Projects
+
+🔬 **Evaluation of Tribological Performance**  
+*Study of g-C₃N₄ coating and biomass-derived silica from rice husk for performance analysis*
+
+🤖 **Grass Cutting Robotic Car (Arduino-Based)**  
+*Autonomous robotic system designed for efficient grass cutting*
+
+🚗 **Automatic Car Safety System**  
+*Embedded safety mechanism for vehicle automation and protection*
+
+---
+
+## 🌱 Currently Learning
+
+- Arduino Sensors & Controllers  
+- Machine Learning Fundamentals  
+- Python for Engineering Applications  
+- Advanced CAD (Fusion 360 & CATIA)
+
+---
+
+## 🤝 Collaboration
+
+✅ Open to collaboration in:
+- Robotics projects  
+- Research & innovation  
+- Academic & open-source work  
+
+---
+
+## ✨ Fun Fact
+
+😄 Fun-loving girl who loves to **travel, explore the world**, and turn ideas into reality!
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Anusha-2006-Tech&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=38BDF8&text_color=D1D5DB&bg_color=0,000000,0F172A" />
+</div>
+
+---
+
+## 😂 Random Dev Joke
+
+<div align="center">
+<a href="https://readme-jokes.vercel.app">
+<img src="https://readme-jokes.vercel.app/api" alt="README Jokes">
+</a>
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<a href="https://www.linkedin.com/in/anusha-sinha-803b47380" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:125me0011@iiitk.ac.in">
+<img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white">
+</a>
+
+---
+
+<i>Happy Coding & Innovating!</i> 🌟
